@@ -1,0 +1,89 @@
+# Configuration par défaut pour Crypto RL Trader
+
+# Paramètres généraux
+general:
+  exchange: binance
+  default_symbol: BTC/USDT
+  default_timeframe: 1h
+  initial_balance: 10000
+  commission: 0.001  # 0.1%
+
+# Environnement de trading
+environment:
+  window_size: 10
+  normalize_obs: true
+
+# Entraînement
+training:
+  default_timesteps: 100000
+  save_interval: 10000
+  log_interval: 10
+
+# Algorithmes et leurs paramètres par défaut
+algorithms:
+  PPO:
+    learning_rate: 0.0003
+    n_steps: 2048
+    batch_size: 64
+    n_epochs: 10
+    gamma: 0.99
+    gae_lambda: 0.95
+    clip_range: 0.2
+    ent_coef: 0.01
+
+  A2C:
+    learning_rate: 0.0007
+    n_steps: 5
+    gamma: 0.99
+    gae_lambda: 1.0
+    ent_coef: 0.01
+
+  DQN:
+    learning_rate: 0.0001
+    buffer_size: 10000
+    learning_starts: 1000
+    batch_size: 32
+    gamma: 0.99
+    exploration_fraction: 0.1
+    exploration_final_eps: 0.05
+
+  SAC:
+    learning_rate: 0.0003
+    buffer_size: 10000
+    batch_size: 256
+    gamma: 0.99
+    tau: 0.005
+
+# Optimisation
+optimization:
+  default_n_trials: 50
+  timesteps_per_trial: 50000
+  db_path: data/params.db
+
+# Backtesting
+backtesting:
+  n_episodes: 10
+  save_plots: true
+  save_trades: true
+
+# Génération de signaux
+signals:
+  confidence_threshold: 0.7
+  default_interval: 60  # secondes
+  use_ensemble: false
+
+# Indicateurs techniques
+indicators:
+  - rsi
+  - macd
+  - bollinger_bands
+  - sma_20
+  - sma_50
+  - ema_12
+  - ema_26
+  - atr
+  - stochastic
+  - obv
+  - adx
+  - cci
+  - williams_r

@@ -1,0 +1,25 @@
+{
+  "BULL": {
+    "start": "2024-09-26",
+    "end": "2025-01-24",
+    "return_pct": 63.7894021888859,
+    "initial_price": 64428.21,
+    "final_price": 105526.58,
+    "volatility": 0.5490129888276558
+  },
+  "RANGE": {
+    "start": "2024-04-29",
+    "end": "2024-08-27",
+    "return_pct": 0.6539813590479532,
+    "initial_price": 62014.0,
+    "final_price": 62419.56,
+    "volatility": 0.5552856119038642
+  },
+  "BEAR": {
+    "start": "2022-03-01",
+    "end": "2022-06-29",
+    "return_pct": -54.93943179085754,
+    "initial_price": 44416.04,
+    "final_price": 20014.12
+  }
+}

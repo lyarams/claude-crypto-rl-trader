@@ -1,0 +1,13 @@
+Algorithm: PPO
+Symbol: BTC/USDT
+Score: 0.4514
+
+Parameters:
+learning_rate: 0.0005203039307296491
+n_steps: 4096
+batch_size: 256
+n_epochs: 17
+gamma: 0.9939585130679939
+gae_lambda: 0.916581686736182
+clip_range: 0.35993083713017904
+ent_coef: 0.04728656278758071
